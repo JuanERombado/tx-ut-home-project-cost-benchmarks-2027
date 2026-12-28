@@ -14,9 +14,12 @@ Planning ranges for **turnkey custom luxury barndominiums**, not unfinished meta
 | High-luxury custom | $450–$650+ per sq ft | Heavier stone, premium windows, complex roofs, elevated millwork and outdoor rooms |
 | Shop or garage wing | Lower than living area | Depends on conditioning, doors, slab, and finish; not priced like living space |
 
-A 3,000–4,500 sq ft luxury home can land in the **$400,000–$1.5 million-plus** range once finishes and site work are counted.
+Whole-home totals follow from the living-area rates above. **Land is excluded.**
 
-Budget bands used for builder matching on the source site: $400,000–$750,000; $750,000–$1,250,000; $1,250,000–$2,000,000; $2,000,000+. These are matching signals, not bids.
+- Entry or smaller turnkey builds of about **1,500–2,000 sq ft**, or shell-plus-basic-finish projects, can start around **$400,000–$600,000+**.
+- Full-size **3,000–4,500 sq ft** turnkey luxury barndominiums at **$275–$450+ per sq ft** typically land around **$825,000–$2,000,000+** once finishes and Hill Country site work are included. At the published floor, 3,000 sq ft × $275 is $825,000; 4,500 sq ft × $450 is $2,025,000.
+
+Budget bands used for builder matching on the source site: $400,000–$750,000; $750,000–$1,250,000; $1,250,000–$2,000,000; $2,000,000+. These are matching signals, not bids. A $400,000 matching band can fit a smaller or simpler project; it does not cover a full-size 3,000–4,500 sq ft turnkey luxury build at the published per-square-foot rates.
 
 ## Exterior package
 
@@ -67,6 +70,6 @@ See [Comal County permits and HOA guide](https://canyonlakebarndominiums.com/gui
 
 ## Building an all-in 2027 budget
 
-Collect a realistic all-in range: house, shop if any, site work, septic, water, power, driveway, and a contingency. Two similar 3,500 sq ft homes can price very differently because of rock, septic design, well depth, utility distance, glass area, limestone coverage, and interior allowances.
+Collect a realistic all-in range: house, shop if any, site work, septic, water, power, driveway, and a contingency. For a full-size 3,000–4,500 sq ft turnkey luxury home, plan around the **$825,000–$2,000,000+** range above, which already includes finishes and typical Hill Country site work. Two similar 3,500 sq ft homes can price very differently because of rock, septic design, well depth, utility distance, glass area, limestone coverage, and interior allowances.
 
 *Source: [canyonlakebarndominiums.com/cost-guide](https://canyonlakebarndominiums.com/cost-guide/) and related guides on the same site, read December 27, 2026. Educational planning information, not a proposal or permit determination.*
